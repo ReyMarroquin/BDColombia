@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Inventario | Que Chimba Empanadas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="index.html"><span>Que</span> Chimba</a>
+      <nav class="nav-links">
+        <a href="admin.html">Dashboard</a>
+        <a href="cocina.html">Cocina</a>
+        <a href="repartidor.html">Repartidor</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="campanas.html">Campañas</a>
+        <a href="login.html" class="button">Login Admin</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="section">
+      <div class="section-headline">
+        <div>
+          <h2>Panel de inventario</h2>
+          <p>Controla las existencias y detecta productos con baja rotación.</p>
+        </div>
+      </div>
+      <div class="inventory-grid"></div>
+    </section>
+    <section class="section">
+      <div class="banner" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Alerta de reposición</h3>
+          <p>Los productos con menos de 10 unidades deben reponerse pronto para evitar interrupciones.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Que Chimba Empanadas · Panel Inventario UI</footer>
+</body>
+</html>

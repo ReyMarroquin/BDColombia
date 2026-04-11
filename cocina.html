@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Cocina | Que Chimba Empanadas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="index.html"><span>Que</span> Chimba</a>
+      <nav class="nav-links">
+        <a href="admin.html">Dashboard</a>
+        <a href="cocina.html">Cocina</a>
+        <a href="repartidor.html">Repartidor</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="campanas.html">Campañas</a>
+        <a href="login.html" class="button">Login Admin</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="section">
+      <div class="section-headline">
+        <div>
+          <h2>Panel de cocina</h2>
+          <p>Ordenes activas y tiempos estimados para salida rápida.</p>
+        </div>
+      </div>
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Orden</th>
+              <th>Items</th>
+              <th>Estado</th>
+              <th>ETA</th>
+            </tr>
+          </thead>
+          <tbody class="kitchen-list"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-headline">
+        <h2>Consejos de servicio</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Prioriza las órdenes calientes</h3>
+          <p>Prepara primero las empanadas que deben salir en los próximos 5 minutos.</p>
+        </article>
+        <article class="service-card">
+          <h3>Control de calidad</h3>
+          <p>Revisa el dorado y el relleno antes de empacar cada pedido.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="banner">
+        <div>
+          <h3>Conecta con el panel de delivery</h3>
+          <p>Las órdenes listas se marcan automáticamente como "en camino" para repartir.</p>
+        </div>
+        <button>Ir a repartidores</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Que Chimba Empanadas · Panel Cocina UI</footer>
+</body>
+</html>
